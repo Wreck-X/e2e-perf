@@ -1,0 +1,14 @@
+# Local config holds real ops key + dummy account credentials — never commit it.
+perf-e2e.config.json
+
+# Editor / tooling
+.omnitype/
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+
+# Sample assignment fixtures — supply your own locally (see perf-e2e.config.json assignmentsZip)
+perf-assignments.zip
+*.zip

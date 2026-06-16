@@ -1,0 +1,19 @@
+{
+  "backendUrl": "http://localhost:3000",
+  "aiUrl": "http://localhost:8000",
+  "opsKey": "SET_TO_ASSIGNMENTS_SYNC_OPS_KEY",
+  "accounts": [
+    { "email": "dummy-account-1@example.com", "password": "CHANGE_ME" },
+    { "email": "dummy-account-2@example.com", "password": "CHANGE_ME" }
+  ],
+  "assignmentsZip": "/absolute/path/to/assignments.zip",
+  "courseName": "Perf E2E Course",
+  "maxAssignments": 3,
+  "pipelineTimeoutMs": 660000,
+  "pollIntervalMs": 5000,
+  "skipPipeline": false,
+  "skipAiHeavy": false,
+  "cleanup": true,
+  "label": "manual run",
+  "env": "local"
+}
